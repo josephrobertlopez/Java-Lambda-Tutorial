@@ -1,3 +1,7 @@
+> **Status:** Study notes from 2025, not maintained.
+>
+> **Family:** Study
+
 ## Java SpringBoot Lambda Tutorial
 
 ### Intallation Steps
